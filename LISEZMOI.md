@@ -12,7 +12,8 @@ data/products.js                   LE fichier à modifier : textes, ingrédients
 assets/tobe.css                    Styles communs
 assets/app.js                      Affichage des fiches (pas besoin d'y toucher)
 images/                            Photos des cookies
-qr/cookies-matcha.svg | .png       QR code vers https://killian3838.github.io/tobe/products/cookies-matcha/
+qr/cookies-matcha.svg | .png       QR code vers https://killian3838.github.io/tobe/m
+m/index.html                       Adresse courte du QR code, qui redirige vers la fiche
 apercu-cookies-matcha.html         Copie autonome de la fiche, pour l'essayer sur téléphone (à ne pas mettre en ligne)
 ```
 
@@ -46,8 +47,10 @@ Pour un autre hébergeur :
 ## QR code
 
 - `qr/cookies-matcha.svg` : vectoriel, à utiliser pour l'impression sur l'emballage.
-- Correction d'erreur élevée (niveau H) : il reste lisible même légèrement abîmé.
-- Taille imprimée conseillée : 2 cm de côté minimum, en gardant la marge blanche autour.
+- Il encode une adresse courte (`/m`), ce qui donne un QR code simple (29 × 29 modules) lisible en petit.
+- Correction d'erreur moyenne (niveau M), noir sur blanc pour un contraste maximal.
+- Taille imprimée : 1,5 cm de côté minimum (2 cm conseillé), en gardant la marge blanche autour.
+- Pour un autre cookie : créer un dossier court (ex. `p/`) avec la même redirection que `m/index.html`.
 - **Il pointe vers l'adresse GitHub Pages** (`killian3838.github.io/tobe`). Si vous passez à votre propre domaine, il faudra régénérer le QR code avant impression et mettre à jour le `domain` dans `data/products.js` et les balises `canonical`/`og:url`. Les emballages déjà imprimés continueront de fonctionner tant que GitHub Pages reste actif.
 
 ## Comment les valeurs nutritionnelles ont été calculées
