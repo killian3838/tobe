@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TOBE — Nos cookies</title>
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..700&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/tobe.css">
+<style>
+.list{list-style:none;margin:0 auto;padding:16px 22px 0;display:grid;gap:14px;max-width:900px}
+.list a{display:flex;align-items:center;gap:18px;text-decoration:none;padding:14px 0;border-bottom:1px solid var(--line)}
+.list .dot{width:72px;height:72px;object-fit:contain;flex:none}
+.list strong{display:block;font:700 1.6rem/1 var(--display);text-transform:uppercase;font-variation-settings:"wdth" 80}
+.list span span{color:var(--muted);font-size:.95rem}
+h1.home{font:700 clamp(2.6rem,12vw,4rem)/.9 var(--display);font-variation-settings:"wdth" 78;text-transform:uppercase;padding:40px 22px 0;margin:0 auto;max-width:900px}
+</style>
+</head>
+<body>
+<h1 class="home">Nos cookies</h1>
+<ul class="list" id="list"></ul>
+<script src="data/products.js"></script>
+<script>
+document.getElementById("list").innerHTML = TOBE.products.map(function(p){
+  return '<li><a href="products/'+p.slug+'/index.html"><img class="dot" alt="" src="images/'+p.image+'"><span><strong>'+p.name+'</strong><span>'+(p.flavour||'')+'</span></span></a></li>';
+}).join("");
+</script>
+</body>
+</html>
